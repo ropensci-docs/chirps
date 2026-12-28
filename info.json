@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "3772b714c443d7df02f9ffaa6cf27b9e532613e3",
+    "author": "Kauê de Sousa <kaue.desousa@inn.no>",
+    "time": "2026-11-03T15:10:23Z",
+    "files": 11,
+    "merge": true,
+    "message": "Merge pull request #60 from AgrDataSci/master\n\nupdate tests"
+  },
+  "repo": "https://github.com/ropensci/chirps",
+  "pkg": "chirps",
+  "time": "2026-12-28T03:33:21Z"
+}
